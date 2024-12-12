@@ -6,33 +6,17 @@ The Recipe Explorer App is a web application designed and developed using the ME
 
 ### Features
 
-* **Homepage:** 
+* **Homepage:** Loading page with picture and navigation bar.
+* **Recipes:** View detailed recipes, including images, step-by-step instructions, and categories.
 * **Add Recipe:** Add new recipes with a title, picture, ingredients, method, and categories.
 * **Edit Recipe:** Edit existing recipes with a user-friendly interface.
-* **Recipes:** View detailed recipes, including images, step-by-step instructions, and categories.
 * **Delete Recipe:**  Delete recipes you no longer need.
 
 ### Screenshots
 
-![image](https://github.com/user-attachments/assets/5b17945f-f52a-4fc1-b04a-0b2203316647)
+![image](https://github.com/user-attachments/assets/2179cf07-351d-4aba-a172-172891065c87)
 
-## 2. Installation Guide
- 
-### Frontend
-
-* **Clone the repository:** git clone https://github.com/username/recipe-app.git
-* **Navigate to the app:** cd recipe-app
-* **Install dependencies if needed:** npm install
-* **Start the development server:** npm start
-
-### Backend
-
-* **Navigate to the backend directory:** cd recipe-app/Backend
-* **Install dependencies if needed:** npm install
-* **Start the server:** nodemon server.js
-
-
-## 3. User Guide
+## 2. User Guide
  
 ### How to Use the App
 
@@ -49,6 +33,20 @@ The Recipe Explorer App is a web application designed and developed using the ME
 #### Delete a Recipe
 1. On the Recipes page, click the Delete button to delete the desired recipe.
 
+## 3. Installation Guide
+ 
+### Frontend
+
+* **Clone the repository:** git clone https://github.com/username/recipe-app.git
+* **Navigate to the app:** cd recipe-app
+* **Install dependencies if needed:** npm install
+* **Start the development server:** npm start
+
+### Backend
+
+* **Navigate to the backend directory:** cd recipe-app/Backend
+* **Install dependencies if needed:** npm install
+* **Start the server:** nodemon server.js
 
 
 
