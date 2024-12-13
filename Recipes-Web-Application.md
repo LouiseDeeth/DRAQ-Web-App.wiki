@@ -21,7 +21,7 @@ The Recipe Explorer App is a web application designed and developed using the ME
 ### How to Use the App
 
 #### Creating a Recipe
-1. Navigate to the Create Recipe page.
+1. Navigate to the Add Recipe page.
 2. Fill in the recipe details (title, picture URL, ingredients, etc.).
 3. Click the Save Recipe button.
 
